@@ -46,8 +46,20 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 
 ## 7. Publish honestly
 - Title, thumbnail and first line promise the same thing the video delivers. No fake proof, no invented numbers.
-- Where a platform asks whether content is AI-generated or altered, answer yes and visually confirm the label is on before publishing.
-- Verify the published post on the platform itself — correct account, correct video, label present — before reporting it live.
+- Upload only the verified final export, to the account confirmed on screen, with visibility, schedule, time zone and series read back before publishing.
+- Where a platform asks whether content is AI-generated or altered, answer yes and visually confirm the label is on the final share screen before publishing. A caption line never substitutes for the label; if it is missing or unverifiable, hold the post.
+- Verify the published post on the platform itself — correct account, correct video, label present, captions showing — and log the live link the same day before reporting it live.
+
+## 8. Read analytics like evidence
+- Judge by the platform's own numbers against the channel's own baseline, after a fair window, with read time and time zone noted. Convert platform timestamps before deciding which day or slot performed.
+- Read the funnel in order: impressions to clicks (thumbnail and title), early drop-off (opening), retention (beats), follows (series promise). Match retention dips to the exact beat and rewrite that beat.
+- Give a series several episodes before judging it; repeat your own proven shape with new subjects, pause what stays flat after honest fixes, and never promise a growth target as guaranteed.
+- Report exact numbers, separate live from scheduled from drafted, and surface a flat or falling trend the same day with a cause and an action.
+
+## 9. Rights before reach
+- Every asset is owned, licensed for this platform and monetisation, or public domain — and written in a rights note per video. Unclear licence means unusable.
+- References are studied for hook, pacing and payoff, then made original. Never reuse another creator's footage, voice, script, music or branding; credit formats and sounds where attribution is expected.
+- No impersonation, no unconsented identifiable people, no private details on screen. Check generated-media and voice terms for commercial use before publishing.
 
 ## Failure handling
 - Views but no follows: the hook works, the payoff or identity does not. Fix the ending and make the series promise visible.
@@ -70,3 +82,6 @@ Read the matching file in `references/` before doing that part of the work:
 8. `references/08-captions-and-text.md` — word-synced captions, safe zones, readability
 9. `references/09-editing-and-assembly.md` — cuts, assembly, frozen-frame verification
 10. `references/10-thumbnails-and-titles.md` — honest promise, readable design, matching outfit
+11. `references/11-publishing-and-platforms.md` — verified export, metadata, AI label gate, live check
+12. `references/12-analytics-and-retention.md` — funnel reading, retention craft, series decisions
+13. `references/13-rights-and-source-media.md` — licences, references, music, privacy
