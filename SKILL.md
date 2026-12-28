@@ -61,6 +61,11 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 - References are studied for hook, pacing and payoff, then made original. Never reuse another creator's footage, voice, script, music or branding; credit formats and sounds where attribution is expected.
 - No impersonation, no unconsented identifiable people, no private details on screen. Check generated-media and voice terms for commercial use before publishing.
 
+## 10. Long-form, series and motion
+- Long-form is chapters, each with promise, proof and payoff; outcome and stakes inside 30 seconds, length set by material, chapter timestamps matching the real edit, shorts cut only from proven moments and re-hooked cold.
+- A series is one repeatable promise with a continuity bible — character lock, locations, props, colours, story facts — updated the day an episode publishes and read before the next. Every episode stands alone for a cold viewer.
+- Motion means something: one hero movement per beat, eased with a clean hold, never linear by default, decisive frame synced to the spoken word. A zoomed still is not animation; sliding, shaking or morphing subjects are rejected.
+
 ## Failure handling
 - Views but no follows: the hook works, the payoff or identity does not. Fix the ending and make the series promise visible.
 - Character drift: stop the batch, return to the locked sheet and reference images; do not patch drifted clips.
@@ -85,3 +90,6 @@ Read the matching file in `references/` before doing that part of the work:
 11. `references/11-publishing-and-platforms.md` — verified export, metadata, AI label gate, live check
 12. `references/12-analytics-and-retention.md` — funnel reading, retention craft, series decisions
 13. `references/13-rights-and-source-media.md` — licences, references, music, privacy
+14. `references/14-long-form-youtube.md` — chapters, retention, packaging, long-to-short
+15. `references/15-series-and-continuity.md` — series promise, continuity bible, episode rhythm
+16. `references/16-motion-and-animation.md` — meaningful motion, easing, real animation checks
