@@ -66,6 +66,11 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 - A series is one repeatable promise with a continuity bible — character lock, locations, props, colours, story facts — updated the day an episode publishes and read before the next. Every episode stands alone for a cold viewer.
 - Motion means something: one hero movement per beat, eased with a clean hold, never linear by default, decisive frame synced to the spoken word. A zoomed still is not animation; sliding, shaking or morphing subjects are rejected.
 
+## 11. Tools, quality gate and workflow
+- Choose the generation tool by the shot, test it on one real beat, and read its own allowance message before a batch; hardest clips first, stop point recorded, never throwaway accounts or unapproved purchases.
+- Nothing ships on a first impression: watch the full export at speed and phone size, verify the file itself, and pass identity, meaning, sync, staging and promise checks. Partial is not pass; a corrected mistake becomes a permanent check.
+- Run one visible pipeline — idea to live to measured — batched by stage, hero slot protected, a small verified buffer kept, missed days reported honestly and never backdated or doubled.
+
 ## Failure handling
 - Views but no follows: the hook works, the payoff or identity does not. Fix the ending and make the series promise visible.
 - Character drift: stop the batch, return to the locked sheet and reference images; do not patch drifted clips.
@@ -93,3 +98,6 @@ Read the matching file in `references/` before doing that part of the work:
 14. `references/14-long-form-youtube.md` — chapters, retention, packaging, long-to-short
 15. `references/15-series-and-continuity.md` — series promise, continuity bible, episode rhythm
 16. `references/16-motion-and-animation.md` — meaningful motion, easing, real animation checks
+17. `references/17-generation-tools-and-allowance.md` — tool choice, quota budget, session safety
+18. `references/18-quality-gate-and-verification.md` — full-export watch, five checks, honest verdicts
+19. `references/19-workflow-batching-and-queue.md` — pipeline states, stage batching, calendar capacity
