@@ -71,6 +71,11 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 - Nothing ships on a first impression: watch the full export at speed and phone size, verify the file itself, and pass identity, meaning, sync, staging and promise checks. Partial is not pass; a corrected mistake becomes a permanent check.
 - Run one visible pipeline — idea to live to measured — batched by stage, hero slot protected, a small verified buffer kept, missed days reported honestly and never backdated or doubled.
 
+## 12. Audience, repurposing and access
+- Comments are research: repeated viewer questions become future beats, genuine comments get spaced human replies, corrections are pinned the same day, and engagement is never bought or faked.
+- Repurposing means re-making the idea natively per platform — re-hooked for a cold viewer, captions re-timed, safe zones and licences checked, AI label confirmed on each share screen, every version logged separately.
+- Accessibility is part of quality: every spoken word captioned to the real audio, no essential fact carried by colour or whisper, no flashing or loud peaks, and localized versions translated for meaning, read aloud, and verified sound-off and captions-off.
+
 ## Failure handling
 - Views but no follows: the hook works, the payoff or identity does not. Fix the ending and make the series promise visible.
 - Character drift: stop the batch, return to the locked sheet and reference images; do not patch drifted clips.
@@ -101,3 +106,6 @@ Read the matching file in `references/` before doing that part of the work:
 17. `references/17-generation-tools-and-allowance.md` — tool choice, quota budget, session safety
 18. `references/18-quality-gate-and-verification.md` — full-export watch, five checks, honest verdicts
 19. `references/19-workflow-batching-and-queue.md` — pipeline states, stage batching, calendar capacity
+20. `references/20-audience-and-community.md` — comments as research, replies, moderation, returning audience
+21. `references/21-repurposing-and-cross-posting.md` — native versions per platform, licences, separate logs
+22. `references/22-accessibility-and-localization.md` — full captions, inclusive sound and vision, native translation
