@@ -76,6 +76,11 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 - Repurposing means re-making the idea natively per platform — re-hooked for a cold viewer, captions re-timed, safe zones and licences checked, AI label confirmed on each share screen, every version logged separately.
 - Accessibility is part of quality: every spoken word captioned to the real audio, no essential fact carried by colour or whisper, no flashing or loud peaks, and localized versions translated for meaning, read aloud, and verified sound-off and captions-off.
 
+## 13. Money, archive and recovery
+- Monetization follows the video's promise: paid relationships disclosed before the call to action, prices and results verified with a date, every asset licensed for commercial use, sponsor terms in writing before production.
+- Archive the full recipe per video — script, prompts, references, voice, captions, rights note and verified export — in permanent storage with rebuildable filenames and two copies of every published master.
+- Diagnose before regenerating: name the exact failure, change one variable, stop after two repeats and fix the input; blockers recorded, never throwaway accounts, missed days reported and never backdated, every failure written into the quality gate.
+
 ## Failure handling
 - Views but no follows: the hook works, the payoff or identity does not. Fix the ending and make the series promise visible.
 - Character drift: stop the batch, return to the locked sheet and reference images; do not patch drifted clips.
@@ -109,3 +114,6 @@ Read the matching file in `references/` before doing that part of the work:
 20. `references/20-audience-and-community.md` — comments as research, replies, moderation, returning audience
 21. `references/21-repurposing-and-cross-posting.md` — native versions per platform, licences, separate logs
 22. `references/22-accessibility-and-localization.md` — full captions, inclusive sound and vision, native translation
+23. `references/23-monetization-and-sponsorship.md` — disclosed paid work, verified claims, commercial licences
+24. `references/24-archive-and-asset-library.md` — full recipe archive, reusable library, backup and recovery
+25. `references/25-troubleshooting-and-recovery.md` — diagnose first, recover schedule, fix published mistakes openly
