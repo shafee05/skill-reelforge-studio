@@ -14,8 +14,23 @@ A complete video-creation skill by Mohammad Shafee. One workflow connecting stor
 - Captions and text: word-for-word sync with real audio, safe zones, readability
 - Editing and assembly: cuts, frozen-frame detection, export verification
 - Thumbnails and titles: one honest promise across title, image and first line
+- Publishing and platforms: verified export, metadata, AI label gate, live check
+- Analytics and retention: funnel reading, retention craft, series decisions
+- Rights and source media: licences, references, music, privacy
+- Long-form YouTube: chapters, retention, packaging, long-to-short
+- Series and continuity: series promise, continuity bible, episode rhythm
+- Motion and animation: meaningful motion, easing, real animation checks
+- Generation tools and allowance: tool choice, quota budget, session safety
+- Quality gate and verification: full-export watch, five checks, honest verdicts
+- Workflow, batching and queue: pipeline states, stage batching, calendar capacity
+- Audience and community: comments as research, replies, moderation, returning audience
+- Repurposing and cross-posting: native versions per platform, licences, separate logs
+- Accessibility and localization: full captions, inclusive sound and vision, native translation
+- Monetization and sponsorship: disclosed paid work, verified claims, commercial licences
+- Archive and asset library: full recipe archive, reusable library, backup and recovery
+- Troubleshooting and recovery: diagnose first, recover schedule, fix published mistakes openly
 
-Reference sections 01-10 are live now; the remaining sections are added daily over the build week (26 December 2026 to 1 January 2027) until the set is complete.
+All 25 reference sections are complete (built 26 December 2026 to 1 January 2027).
 
 ## Install as a skill
 
@@ -45,6 +60,7 @@ No dependencies. SKILL.md is plain Markdown with standard skill frontmatter (nam
 
 ## Version
 
+- v1.0.0, 1 January 2027: complete set, SKILL.md, README, LICENSE and references 01-25, final checklist and full coverage, by Mohammad Shafee
 - v0.1.0, 26 December 2026, Day 1: SKILL.md, README, LICENSE and references 01-10, by Mohammad Shafee
 
 ## Author

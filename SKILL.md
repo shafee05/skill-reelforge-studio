@@ -88,6 +88,16 @@ One workflow that connects story, generation, voice, editing and publishing, so 
 - Frozen or sliding stills: regenerate with a clearer action verb and camera move; a still with zoom is not animation.
 - Allowance exhausted: finish editing and publishing what exists; never create throwaway accounts to farm credits.
 
+## Final checklist
+- Hook: viewer, promise and payoff named in one sentence each; first frame and first line carry the hook.
+- Script: timed aloud, one idea per beat, supplied lines kept word for word, one clear next action.
+- Identity: character sheet and same references every clip; drifted frames regenerated, never patched.
+- Generation: tool chosen by the shot, allowance read from the tool itself, hardest clips first.
+- Sound and text: one fluent voice, effects on visible action, captions timed from real audio inside safe zones.
+- Edit: full export watched at speed and phone size; duration, resolution, audio, frozen frames and sync verified.
+- Publish: title, thumbnail and first line make one honest promise; AI label visually on at the final share screen or hold; live post checked and logged.
+- After: analytics read as a funnel against the channel baseline, rights note and full recipe archived, every failure written into the quality gate.
+
 ## Reference sections
 
 Read the matching file in `references/` before doing that part of the work:
